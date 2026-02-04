@@ -1,0 +1,83 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  
+}
+
+.body{
+  background: #bfcaee;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+.tarjeta{
+  display: flex;
+  width: 700px;
+  background: white;
+  border: 1px solid #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  padding: 30px 20px;
+}
+.resultado{
+  background: linear-gradient(to bottom, #6a5cff, #4e3cff);
+  color: white;
+  width: 50%;
+  text-align: center;
+  padding: 40px;
+}
+
+.titulo{
+  opacity: 0.8;
+}
+.circulo{
+  background: rgba(0,0,0,0.2);
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-size: 30px;
+  opacity: 0.7;
+}
+
+.texto{
+    font-size: 15px;
+}
+
+.resumen{
+  width: 50%;
+  padding: 40px;
+  margin-bottom: 20px;
+}
+
+
+.item{
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.reaction{ background: #460d0d; color: #ff5559; }
+.memory{ background: #514529; color: #ffb810; }
+.verbal{ background: #377e6b; color: #00b884; }
+.visual{ background: #21244e; color: #5f6cfe; }
+
+button{
+  width: 100%;
+  padding: 18px;
+  border: none;
+  border-radius: 30px;
+  background: #2f3b38;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
